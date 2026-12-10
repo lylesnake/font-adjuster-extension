@@ -21,7 +21,7 @@ The Font Adjuster extension for Firefox requires the following prerequisite know
 
 In addition to the above, an HTML editor will be necessary. For this documentation, the open source software Notepad++ was utilized. 
 
-###Organization
+### Organization
 The extension is contained in one archive. See the  Archiving Files Reference Guide  for more information on file archives. The code references other files in the archive, so proper file structure is critical. 
 
 Inside the root of the archive is **manifest.json** and the **assets** folder. The **assets** folder contains all of the files the manifest references. Within the **assets** folder is the **images** folder, which contains the icons for the extension, and the **js** folder, which contains the necessary JavaScript files. The file path is shown below.
@@ -392,11 +392,11 @@ Once Font Adjuster has been located, click on it. The home page for it will appe
 
 Firefox will notify the user that the add-on was successfully installed. Click Okay to close the notification. 
 
-### Uninstallation 
+## Uninstallation 
 
 To uninstall the extension, right-click on its icon in the address bar and select Remove Extension in the dropdown menu. Firefox will ask the user to confirm the removal of the extension via a popup. Click the blue Remove button on the popup to complete the uninstallation. 
 
-###Using Font Adjuster
+## Using Font Adjuster
 
 The extension is accessed via a popup that can opened at any time by clicking on the Font Adjuster on the upper right side of the toolbar. 
 
@@ -410,7 +410,7 @@ The popup contains a heading, three buttons, and instructions on how to use the 
 
 *Figure 13 - The Font Adjuster popup*
 
-### Limitations
+## Limitations
 
 Font Adjuster is a lightweight extension; it does not store any information about the user or previously visited webpages. This means that every time a page is refreshed, the font will return to its default size. Additionally, if new text appears on the screen, for example in a chatroom, it will appear at its default size. 
 
