@@ -1,9 +1,6 @@
 # Font Adjuster Extension Technical Guide
 #### Lyle Schwemley
-#### 2022, last pdated 2026
-
-## Contents
-[TOC]
+#### 2022, last updated 2026
 
 ## Purpose
 This technical guide documents the Font Adjuster extension, its functionality, code, implementation, and uses. It is provided for the development team and end users of the extension alike to fully understand what the program does and to facilitate troubleshooting of and further updates to the extension. 
