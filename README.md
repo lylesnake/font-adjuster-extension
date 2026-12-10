@@ -44,14 +44,15 @@ Inside the root of the archive is **manifest.json** and the **assets** folder. T
 
 The extension is primarily organized through the manifest. The overall structure of the extension is pictured below. 
 
-->![Structure](https://64.media.tumblr.com/383ca4b2b0155918aec0cb8b8552015f/30f684b09384056e-ce/s1280x1920/e7dfeb4a12f0c54086c6ce3402cf9daa93c32a3f.pnj) <-
-->*Figure 2 - Structure of the Font Adjuster extension*<-
+![Structure](https://64.media.tumblr.com/383ca4b2b0155918aec0cb8b8552015f/30f684b09384056e-ce/s1280x1920/e7dfeb4a12f0c54086c6ce3402cf9daa93c32a3f.pnj)
+
+*Figure 2 - Structure of the Font Adjuster extension*
 
 ### Manifest.json
 
 All extensions must have a **manifest.json** that contains the metadata needed by the WebExtensions API to know what the extension is, such as the name, version number, description, and the icon used to represent the extension. Name, version, and manifest_version are required keys. Description and icon keys are optional, but it is best practice to include them. In addition to the necessary metadata, **manifest.json** also includes references to **popup.html** and **fontsize.js**. Below is the complete **manifest.json** for the Font Adjuster extension. 
 
-``` js
+```js
 {
 	"name": "Font Adjuster", 
 	"version": "0.0.1", 
@@ -98,7 +99,7 @@ The  `<style></style>`  section of the code is written in CSS and dictates the a
 
 Below is the complete **popup.html**. 
 
-``` html
+```html
 <!doctype html>
 <html lang="en">
 	<head>
@@ -391,7 +392,7 @@ Once Font Adjuster has been located, click on it. The home page for it will appe
 
 Firefox will notify the user that the add-on was successfully installed. Click Okay to close the notification. 
 
-###Uninstallation 
+### Uninstallation 
 
 To uninstall the extension, right-click on its icon in the address bar and select Remove Extension in the dropdown menu. Firefox will ask the user to confirm the removal of the extension via a popup. Click the blue Remove button on the popup to complete the uninstallation. 
 
@@ -399,13 +400,15 @@ To uninstall the extension, right-click on its icon in the address bar and selec
 
 The extension is accessed via a popup that can opened at any time by clicking on the Font Adjuster on the upper right side of the toolbar. 
 
-->![Icon](https://64.media.tumblr.com/8dbab97404aa2d0a096bed7fd0be2833/ffc8df75c78c67bb-b4/s250x400/05d8ba8f2dd663d04abfd3c2b35a6075b017d700.pnj)<- 
-->*Figure 12 - The Font Adjuster icon* <-
+![Icon](https://64.media.tumblr.com/8dbab97404aa2d0a096bed7fd0be2833/ffc8df75c78c67bb-b4/s250x400/05d8ba8f2dd663d04abfd3c2b35a6075b017d700.pnj)
+
+*Figure 12 - The Font Adjuster icon*
 
 The popup contains a heading, three buttons, and instructions on how to use the extension. To increase the font size on a webpage, click the A+ button. To decrease the font size, click the A- button. The font increases or decreases by a factor of 10% per click. Clicking the Default Size button returns the font to its original size. 
 
-->![Popup](https://64.media.tumblr.com/e09584203ee4a4b29f100396edb86e17/ffc8df75c78c67bb-11/s400x600/7695228b30e6ff8784eefffe41417f6fc559fc28.pnj)<-
-->*Figure 13 - The Font Adjuster popup* <-
+![Popup](https://64.media.tumblr.com/e09584203ee4a4b29f100396edb86e17/ffc8df75c78c67bb-11/s400x600/7695228b30e6ff8784eefffe41417f6fc559fc28.pnj)
+
+*Figure 13 - The Font Adjuster popup*
 
 ### Limitations
 
